@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Page d'Accueil</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; background-color: #e9ecef; }
+        .card { background: white; padding: 40px; border-radius: 10px; display: inline-block; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #28a745; }
+        a { text-decoration: none; color: #007bff; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Bienvenue sur l'application sécurisée !</h1>
+    <p>Vous êtes connecté avec succès.</p>
+
+    <div style="margin-top: 20px;">
+        <a href="/user/dashboard">Aller au Dashboard User</a> |
+        <a href="/admin/dashboard">Aller au Dashboard Admin</a> |
+        <a href="/logout">Se déconnecter</a>
+    </div>
+</div>
+</body>
+</html>
